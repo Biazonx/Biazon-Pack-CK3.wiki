@@ -1,4 +1,5 @@
-Hussite Flavor
+**Hussite Flavor**
+
 ![Captura de tela 2025-06-16 214255](https://github.com/user-attachments/assets/0ec28ca3-275e-431d-bcf9-78084e5a066d)
 ![Captura de tela 2025-06-16 214241](https://github.com/user-attachments/assets/fe849f31-40c5-4096-bee1-22b03461695f)
 ![Captura de tela 2025-06-16 214314](https://github.com/user-attachments/assets/fe18302a-768e-46f7-acbd-40c258b8a558)
